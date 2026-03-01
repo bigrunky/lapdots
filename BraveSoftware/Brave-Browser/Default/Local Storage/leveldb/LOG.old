@@ -1,6 +1,0 @@
-2026/03/01-00:50:36.606 5 Reusing MANIFEST /home/runk/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
-2026/03/01-00:50:36.615 5 Recovering log #19
-2026/03/01-00:50:36.617 5 Reusing old log /home/runk/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000019.log 
-2026/03/01-00:50:57.241 5 Level-0 table #23: started
-2026/03/01-00:50:57.248 5 Level-0 table #23: 12717 bytes OK
-2026/03/01-00:50:57.252 5 Delete type=0 #19
