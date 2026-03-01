@@ -1,0 +1,75 @@
+[2026-02-10 17:49:42.957][verbose] Chromium sandbox is enabled
+[2026-02-10 17:49:42.960][info] Running version 2025.14
+[2026-02-10 17:49:42.961][error] Failed to read changelog.txt ENOENT, changes.txt not found in /usr/lib/mullvad-vpn/app.asar
+[2026-02-10 17:49:43.043][info] Detected locale: en-US
+[2026-02-10 17:49:43.326][error] Failed to check autostart file: ENOENT: no such file or directory, access '/home/runk/.config/autostart/mullvad-vpn.desktop'
+[2026-02-10 17:49:43.346][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:43.361][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:46.901][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:46.904][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:47.276][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:47.277][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:49.186][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:49.188][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:49.405][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:49.407][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.052][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.054][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.449][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.450][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.653][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.655][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.741][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.743][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.885][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.887][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.939][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:50.940][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.123][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.125][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.171][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.173][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.403][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.405][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.908][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:51.909][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.044][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.046][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.304][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.306][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.406][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.407][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.495][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:52.497][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:49:53.046][error] Failed to connect to daemon: Failed to connect before the deadline
+[2026-02-10 17:49:53.046][error] Unable to connect to daemon: Failed to connect before the deadline
+[2026-02-10 17:50:06.048][error] Failed to connect to daemon: Failed to connect before the deadline
+[2026-02-10 17:50:06.048][error] Failed to reconnect - Error: Failed to connect before the deadline
+[2026-02-10 17:50:06.556][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:06.558][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:12.225][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:12.227][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:14.906][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:14.908][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.206][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.209][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.390][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.393][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.746][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:15.748][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.189][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.191][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.407][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.409][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.653][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.655][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.865][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:16.866][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:17.056][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:17.058][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:19.050][error] Failed to connect to daemon: Failed to connect before the deadline
+[2026-02-10 17:50:19.050][error] Failed to reconnect - Error: Failed to connect before the deadline
+[2026-02-10 17:50:21.831][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:21.833][error] Failed to request the version info: No connection established to daemon
+[2026-02-10 17:50:25.668][info] before-quit received
+[2026-02-10 17:50:25.669][info] Quit initiated

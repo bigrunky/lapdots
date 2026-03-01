@@ -1,0 +1,12 @@
+[2026-02-10 17:53:44.771][info] setAccountExpiry(undefined) called at 2026-02-10T23:53:44.771Z
+[2026-02-10 17:53:44.773][verbose] Tunnel state: disconnected
+[2026-02-10 17:53:44.774][verbose] Initial: Wrong content height: 597, expected 568
+[2026-02-10 17:53:44.901][verbose] Tunnel state: disconnected
+[2026-02-10 17:54:02.607][info] Creating account
+[2026-02-10 17:54:04.978][info] setAccountExpiry(undefined) called at 2026-02-10T23:54:04.978Z
+[2026-02-10 17:54:05.125][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-10T23:54:05.125Z
+[2026-02-10 17:54:24.575][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-10T23:54:24.574Z
+[2026-02-10 17:54:41.813][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-10T23:54:41.813Z
+[2026-02-10 17:55:03.041][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-10T23:55:03.041Z
+[2026-02-10 18:42:46.453][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-11T00:42:46.453Z
+[2026-02-10 22:36:50.916][info] setAccountExpiry(2026-02-10T23:54:02.000Z) called at 2026-02-11T04:36:50.916Z

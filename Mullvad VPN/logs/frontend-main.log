@@ -1,0 +1,19 @@
+[2026-02-10 17:53:44.270][verbose] Chromium sandbox is enabled
+[2026-02-10 17:53:44.273][info] Running version 2025.14
+[2026-02-10 17:53:44.274][error] Failed to read changelog.txt ENOENT, changes.txt not found in /usr/lib/mullvad-vpn/app.asar
+[2026-02-10 17:53:44.353][info] Detected locale: en-US
+[2026-02-10 17:53:44.433][info] Verified socket ownership
+[2026-02-10 17:53:44.434][info] Connected to the daemon
+[2026-02-10 17:53:44.550][info] Skip autoconnect because account number is not set
+[2026-02-10 17:53:44.768][error] Failed to check autostart file: ENOENT: no such file or directory, access '/home/runk/.config/autostart/mullvad-vpn.desktop'
+[2026-02-10 17:54:05.125][info] Showing notification icon: "Account is out of time"
+[2026-02-10 17:54:24.574][info] Showing notification icon: "Account is out of time","Account is out of time"
+[2026-02-10 17:54:41.813][info] Showing notification icon: "Account is out of time","Account is out of time","Account is out of time"
+[2026-02-10 17:55:03.040][info] Showing notification icon: "Account is out of time","Account is out of time","Account is out of time","Account is out of time"
+[2026-02-10 18:42:46.453][info] Showing notification icon: "Account is out of time","Account is out of time","Account is out of time","Account is out of time","Account is out of time"
+[2026-02-10 18:53:44.439][verbose] GRPC Channel connectivity state changed to 2
+[2026-02-10 19:53:44.441][verbose] GRPC Channel connectivity state changed to 2
+[2026-02-10 20:53:44.442][verbose] GRPC Channel connectivity state changed to 2
+[2026-02-10 21:53:44.443][verbose] GRPC Channel connectivity state changed to 2
+[2026-02-10 22:36:50.916][info] Showing notification icon: "Account is out of time","Account is out of time","Account is out of time","Account is out of time","Account is out of time","Account is out of time"
+[2026-02-10 22:53:44.444][verbose] GRPC Channel connectivity state changed to 2
